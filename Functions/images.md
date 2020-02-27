@@ -59,8 +59,7 @@ option.
 
 ### mixtape
 
-`mixtape.moe` is a pomf.clone that has become fairly stable and reliable. It is
-an all around good host to use.
+`mixtape.moe` used to be ok. Not anymore really.
 
 ### vgy.me
 
