@@ -14,7 +14,6 @@ Options:
   --help  Show this message and exit.
 
 Commands:
-  artist       Find all releases by an artist and queue them
   descgen      Generate a description from metadata sources
   downconv     Downconvert a dir of 24bit FLACs to 16bit
   images       Create and manage uploads to image hosts
