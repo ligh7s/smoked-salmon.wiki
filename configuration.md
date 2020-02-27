@@ -184,10 +184,10 @@ be installed and in your PATH.
 
 ##### SIMULTANEOUS_SPECTRALS - Int (Default: 3)
 
-Similar to the downloads, spectrals can be generated simultaneously, taking
-advantage of multiple threads in a computer. If your computer is an absolute
-beast, this number can be cranked up very high. But if it's shit, the number
-should be left as is, or dialed lower.
+Spectrals can be generated simultaneously, taking advantage of multiple
+threads in a computer. If your computer is an absolute beast, this number can be
+cranked up very high. But if it's shit, the number should be left as is, or dialed
+lower.
 
 ##### SIMULTANEOUS_CONVERSIONS - Int (Default: 2)
 
