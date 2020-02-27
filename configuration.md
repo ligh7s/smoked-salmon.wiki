@@ -215,12 +215,11 @@ API, so it is beneficial to limit the amount of requests you make.
 
 ##### TIDAL_FETCH_REGIONS - List\[Str\] (Default: None)
 
-Not every region can fetch metadata for a Tidal release. By default, salmon
-will iterate over all accounts with which you have a downloader account when
-scraping a release. However, should you want to manually specify the list which
-which you want metadata to be scraped, you can set it here. This is not the
-same as `TIDAL_SEARCH_REGIONS`, as this pertains to the fetching of metadata
-for specific releases, while that pertains to searching tidal for releases.
+Not every region can fetch metadata for a Tidal release. However, should you
+want to manually specify the list which which you want metadata to be scraped,
+you can set it here. This is not the same as `TIDAL_SEARCH_REGIONS`, as this
+pertains to the fetching of metadata for specific releases, while that
+pertains to searching tidal for releases.
 
 ##### USER_AGENT - Str (Default: 'salmon uploading tools, maintained by lights')
 
