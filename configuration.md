@@ -245,7 +245,11 @@ description. This is not the group description.
 
 Include the bitrates of tracks in the torrent description after their length.
 
-##### ICONS_IN_RED_DESCRIPTIONS - Bool (Default: False)
+##### USE_UPC_AS_CATNO - Bool (Default: True)
+
+By default if a catalogue number is not found, the script will put the UPC code as the catalogue number on site.
+
+##### US - Bool (Default: False)
 
 If you want to have icons for each of the metadata sources alongside their name
 in the descriptions on RED, enable this.
