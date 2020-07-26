@@ -15,11 +15,11 @@ only moved to this directory after having been uploaded to RED, so it is safe
 to make this folder one that is actively scanned by a torrent client that
 deletes `.torrent` files.
 
-##### RED_SESSION - Str
+##### One of RED_SESSION or OPS_SESSION- Str
 
-We cannot get data or upload to Redacted without authentication. This must be
+We cannot get data or upload to the site without authentication. This must be
 set in order to properly utilize any uploading functionality. To get it, open
-your browser, log into RED with Remember Me checked, right click, go to Inspect
+your browser, log into RED or OPS with Remember Me checked, right click, go to Inspect
 Element, then to the Application tab, and then copy the entire cookie with the
 value labeled `Session`.
 
@@ -42,8 +42,35 @@ a token.
 
 # Optional
 
-## General
+## Tracker  
+  
+##### TRACKER_LIST - List (Example: TRACKER_LIST=['RED','OPS'])  
+This is the list of trackers the script will offer you the choice of uploading to.  
 
+##### DEFAULT_TRACKER - Str  
+This should be set to the three letter code of the tracker you want the script to upload to if not given an explicit choice with -t.  
+  
+##### RED_API_KEY -  Str
+If this is set the script will upload to RED using the API rather than using upload.php
+  
+##### MULTI_TRACKER_UPLOAD - Str (Default: True)
+If True the script will offer the chance to upload to another tracker after the first upload is done.
+ 
+## General
+  
+##### CHECK_REQUESTS - Str (Default: True)
+Set to false if you do not want the script to search for possible request fills.  
+
+##### ALWAYS_ASK_FOR_REQUEST_FILL - Str (Default: False)  
+Set to true if you always want to be prompted to input a request id, even if the script doesn't think there are any to fill.  
+
+##### CHECK_RECENT_UPLOADS - Str (Default: True)
+Set to false if you do not want the script to search the log for recent possible dupes.
+
+##### LOG_DUPE_TOLERANCE - Number (Default: 0.5)
+This is how similar a recent upload has to seem for the script to flag it as a possible dupe.
+This uses pythons inbuilt SequenceMatcher
+ 
 ##### COPY_UPLOADED_URL_TO_CLIPBOARD - Bool (Default: False)
 
 Do not enable this if you are uploading remotely over SSH. It will copy the
@@ -161,7 +188,7 @@ If you are uploading locally and you don't want to use the web interface to view
 spectrals, you can open them with feh instead. This requires you to install `feh`
 and to have an X server running.
 
-##### PROMPT_PUDDLETAG - BOol (Default: False)
+##### PROMPT_PUDDLETAG - Bool (Default: False)
 
 Whether or not to prompt to open files in puddltag for manual tag editing once the
 metadata process is complete. This requires you to install `puddletag` and to
