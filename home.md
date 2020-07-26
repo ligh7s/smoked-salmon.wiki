@@ -25,6 +25,7 @@ Commands:
   transcode    Transcode a dir of FLACs into "perfect" MP3
   up           Upload an album folder to RED
   web          Start the salmon web server
+  checkspecs   Check the spectrals for an torrent already on site.
 ```
 
 ## Setup
