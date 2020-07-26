@@ -21,11 +21,12 @@ Commands:
   metas        Search for releases from metadata providers
   migrate      Migrate database to newest version
   specs        Generate and open spectrals for a folder
+  checkspecs   Check the spectrals for a torrent already on site.
   tag          Interactively tag an album
   transcode    Transcode a dir of FLACs into "perfect" MP3
   up           Upload an album folder to RED
   web          Start the salmon web server
-  checkspecs   Check the spectrals for an torrent already on site.
+  
 ```
 
 ## Setup
