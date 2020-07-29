@@ -276,7 +276,7 @@ Include the bitrates of tracks in the torrent description after their length.
 
 By default if a catalogue number is not found, the script will put the UPC code as the catalogue number on site.
 
-##### US - Bool (Default: False)
+##### ICONS_IN_DESCRIPTIONS - Bool (Default: False)
 
 If you want to have icons for each of the metadata sources alongside their name
 in the descriptions on RED, enable this.
