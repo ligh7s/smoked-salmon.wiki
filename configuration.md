@@ -62,7 +62,7 @@ This is the folder to which `.torrent` files are saved specifically for RED uplo
 
 ##### OPS_DOTTORRENTS_DIR - Path
 
-This is the folder to which `.torrent` files are saved specifically for RED uploads. Overrides DOTTORRENTS_DIR.
+This is the folder to which `.torrent` files are saved specifically for OPS uploads. Overrides DOTTORRENTS_DIR.
  
 ## General
   
