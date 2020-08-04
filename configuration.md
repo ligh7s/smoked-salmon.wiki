@@ -11,7 +11,7 @@ add the option and your selected value to your `config.py` file.
 ##### DOTTORRENTS_DIR - Path
 
 This is the folder to which `.torrent` files are saved. `.torrent` files are
-only moved to this directory after having been uploaded to RED, so it is safe
+only moved to this directory after having been uploaded, so it is safe
 to make this folder one that is actively scanned by a torrent client that
 deletes `.torrent` files.
 
@@ -55,6 +55,14 @@ If this is set the script will upload to RED using the API rather than using upl
   
 ##### MULTI_TRACKER_UPLOAD - Str (Default: True)
 If True the script will offer the chance to upload to another tracker after the first upload is done.
+
+##### RED_DOTTORRENTS_DIR - Path
+
+This is the folder to which `.torrent` files are saved specifically for RED uploads. Overrides DOTTORRENTS_DIR.
+
+##### OPS_DOTTORRENTS_DIR - Path
+
+This is the folder to which `.torrent` files are saved specifically for RED uploads. Overrides DOTTORRENTS_DIR.
  
 ## General
   
