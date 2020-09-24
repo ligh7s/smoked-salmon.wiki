@@ -57,12 +57,19 @@ you create your application, a client ID will be presented to you. Paste the
 client ID (NOT the client secret) into your config as the `IMGUR_CLIENT_ID`
 option.
 
-### mixtape
+### emp
 
-`mixtape.moe` used to be ok. Not anymore really.
+jerking.empornium.ph image host of a well known porn torrent tracker.
+Doesn't require an account and seems speedy and reliable.
+At least one person has been happily using this site as a spectral
+ host for a while now with no issues. Put emp in your config file
+ if you want to use this site.
 
-### vgy.me
+### Removed: mixtape & vgy
+
+mixtape.moe no longer exists.
 
 vgy is also a good image host, but they do not allow images to be used for
-torrent site-related purposes. I don't recommend using this for site usage,
-but it will work well for casual images. They offer image deletion.
+torrent site-related purposes. 
+They no longer allow uploading without logging in.
+Support has been removed.
